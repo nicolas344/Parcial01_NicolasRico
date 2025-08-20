@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Lista de Vuelos</title></head>
+<body>
+    <h1>Lista de Vuelos</h1>
+    <ul>
+        {% for vuelo in vuelos %}
+            <li style="color: {% if vuelo.type == 'Nacional' %}blue{% endif %}; font-weight: {% if vuelo.type == 'Internacional' %}bold{% endif %};">
+                {{ vuelo.id }} - {{ vuelo.name }} - {{ vuelo.type }} - ${{ vuelo.price }}
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
